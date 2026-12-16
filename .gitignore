@@ -1,0 +1,40 @@
+# Virtual environments & Python caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.paddlex/
+
+# Secrets & local credentials
+.env
+.env.*
+telegram_config.json
+.streamlit/secrets.toml
+
+# Local SQLite databases, backups & evidence media (privacy / PII)
+data/surveillance.db
+data/detections.db
+data/detections_log.csv
+data/persons_backup.json
+data/persons/
+data/vehicles/
+data/snapshots/
+data/face_crops/
+data/avatars/
+data/uploaded_cctv/
+data/wanted_faces/
+data/stolen_vehicles/
+saved_clips/
+
+# Downloaded model weights
+models/
+*.pt
+*.onnx
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

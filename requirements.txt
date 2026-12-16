@@ -1,0 +1,8 @@
+streamlit
+ultralytics
+opencv-python
+paddlepaddle
+paddleocr
+pandas
+pillow
+numpy
